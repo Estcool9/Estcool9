@@ -18,12 +18,18 @@ Mon portfolio rassemble mon parcours, mes réalisations et mes projets technique
 | --- | --- |
 | [Bulkwart Register](https://github.com/Estcool9/Bulkwart-register) | Service d’inscription auto-hébergé et extension d’administration pour Stalwart et Bulwark. |
 | [Overleaf MCP Quickstart](https://github.com/Estcool9/overleaf-mcp-quickstart) | Guide et outillage de déploiement multi-utilisateur pour Overleaf Web MCP. |
+| [Open WebUI Infrastructure Helper](https://github.com/Estcool9/openwebui-infrastructure-helper) | Skill générique et orienté sécurité pour Open WebUI + Open Terminal MCP. |
 | [Flipsky ESC Protocol Analysis](https://github.com/Estcool9/flipsky-esc-protocol-analysis) | Recherche et documentation statique du protocole FTESC, avec codecs hors ligne. |
 | [CoreProtect AutoBuild](https://github.com/Estcool9/CoreProtect-AutoBuild) | Automatisation communautaire de compilation et publication de builds CoreProtect. |
+| [Kanaye](https://github.com/Estcool9/website-kanaye) | Site vitrine d’un projet étudiant collectif de l’ESIROI. |
+| [Projetdefou](https://github.com/Estcool9/Projetdefou) | Projet frontend/CSS. |
 | [REVOLT ENGINE](https://revolt-engine.com/) | Projet entrepreneurial autour de la mobilité électrique, auquel je contribue. |
-| [Kanaye](https://kanaye.est1.dev/) | Site vitrine d’un projet étudiant collectif de l’ESIROI. |
 
 Les projets d’analyse de protocoles sont documentaires et expérimentaux : leurs limites, l’absence de validation matérielle et les fonctions non implémentées sont précisées dans les dépôts concernés.
+
+## Index des projets
+
+Retrouve les dépôts publics et leur organisation dans le [catalogue des projets Estcool9](https://github.com/Estcool9/estcool9-projects). Les dépôts privés ne sont pas inclus dans cet index public.
 
 ## Contact
 
