@@ -28,7 +28,6 @@ Les projets d’analyse de protocoles sont documentaires et expérimentaux : leu
 ## Contact
 
 - Portfolio : **[est1.dev](https://est1.dev/)**
-- E-mail : **[esteban@est1.dev](mailto:esteban@est1.dev)**
 - GitHub : **[@Estcool9](https://github.com/Estcool9)**
 
 ---
