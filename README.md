@@ -1,41 +1,20 @@
-# Esteban Bueno
+# Hi, I'm Esteban 👋
 
-Étudiant en **Cycle Préparatoire Intégré à l’ESIROI**, à La Réunion, je développe des projets autour du **web**, des **systèmes Linux**, des **réseaux**, de l’automatisation et des technologies connectées.
+I'm a student at **ESIROI** in Réunion, France. I enjoy building practical projects around software, web development and technology.
 
-Mon portfolio rassemble mon parcours, mes réalisations et mes projets techniques : **[est1.dev](https://est1.dev/)**.
+- 🌐 Portfolio: [est1.dev](https://est1.dev)
+- 💻 Interests: web development, Linux, networking and automation
+- 🔌 Also exploring electronics and connected systems
 
-## Domaines explorés
+## Featured projects
 
-- **Développement web :** HTML, CSS, JavaScript et création de sites vitrines.
-- **Systèmes & infrastructure :** Linux, Debian, Proxmox, Docker, Nginx, DNS, TLS et Coolify.
-- **Programmation & automatisation :** Python, scripts et intégration de services.
-- **Électronique & IoT :** ESP32, Home Assistant et analyse de protocoles.
-- **Conception :** Fusion 360, modélisation et impression 3D.
+- [Bulkwart Register](https://github.com/Estcool9/Bulkwart-register) — Self-hosted registration tools.
+- [Overleaf MCP Quickstart](https://github.com/Estcool9/overleaf-mcp-quickstart) — A quickstart for deploying Overleaf MCP.
+- [Open WebUI Infrastructure Helper](https://github.com/Estcool9/openwebui-infrastructure-helper) — Infrastructure helper tools for Open WebUI.
+- [Flipsky ESC Protocol Analysis](https://github.com/Estcool9/flipsky-esc-protocol-analysis) — Research and documentation on the FTESC protocol.
+- [CoreProtect AutoBuild](https://github.com/Estcool9/CoreProtect-AutoBuild) — Build and release automation for CoreProtect.
 
-## Projets sélectionnés
-
-| Projet | Description |
-| --- | --- |
-| [Bulkwart Register](https://github.com/Estcool9/Bulkwart-register) | Service d’inscription auto-hébergé et extension d’administration pour Stalwart et Bulwark. |
-| [Overleaf MCP Quickstart](https://github.com/Estcool9/overleaf-mcp-quickstart) | Guide et outillage de déploiement multi-utilisateur pour Overleaf Web MCP. |
-| [Open WebUI Infrastructure Helper](https://github.com/Estcool9/openwebui-infrastructure-helper) | Skill générique et orienté sécurité pour Open WebUI + Open Terminal MCP. |
-| [Flipsky ESC Protocol Analysis](https://github.com/Estcool9/flipsky-esc-protocol-analysis) | Recherche et documentation statique du protocole FTESC, avec codecs hors ligne. |
-| [CoreProtect AutoBuild](https://github.com/Estcool9/CoreProtect-AutoBuild) | Automatisation communautaire de compilation et publication de builds CoreProtect. |
-| [Kanaye](https://github.com/Estcool9/website-kanaye) | Site vitrine d’un projet étudiant collectif de l’ESIROI. |
-| [Projetdefou](https://github.com/Estcool9/Projetdefou) | Projet frontend/CSS. |
-| [REVOLT ENGINE](https://revolt-engine.com/) | Projet entrepreneurial autour de la mobilité électrique, auquel je contribue. |
-
-Les projets d’analyse de protocoles sont documentaires et expérimentaux : leurs limites, l’absence de validation matérielle et les fonctions non implémentées sont précisées dans les dépôts concernés.
-
-## Index des projets
-
-Retrouve les dépôts publics et leur organisation dans le [catalogue des projets Estcool9](https://github.com/Estcool9/estcool9-projects). Les dépôts privés ne sont pas inclus dans cet index public.
-
-## Contact
-
-- Portfolio : **[est1.dev](https://est1.dev/)**
-- GitHub : **[@Estcool9](https://github.com/Estcool9)**
+See the [full project index](https://github.com/Estcool9/estcool9-projects) for more.
 
 ---
-
-*Esteban Bueno — développement web, systèmes et projets techniques à La Réunion.*
+[Website](https://est1.dev) · [GitHub](https://github.com/Estcool9)
