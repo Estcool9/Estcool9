@@ -1,4 +1,4 @@
-# Hi, I'm Esteban 👋
+# Hi, I'm Esteban
 
 I'm a student at **ESIROI** in Réunion, France. I enjoy building practical projects around software, web development and technology.
 
