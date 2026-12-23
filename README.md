@@ -1,10 +1,10 @@
 <a href="https://est1.dev"><img src="banner.svg" alt="Esteban Bueno, développeur web à La Réunion" width="100%"></a>
 
-Je développe des sites web, j'administre les serveurs qui les font tourner et je fais travailler des agents IA sur mes propres machines. J'étudie à l'ESIROI, l'école d'ingénieurs de La Réunion, et je suis cofondateur de [REVOLT ENGINE](https://revolt-engine.com).
+Je développe des sites web, j'administre les serveurs qui les font tourner et je fais travailler des agents IA sur mes propres machines. Je suis aussi cofondateur de [REVOLT ENGINE](https://revolt-engine.com).
 
-*I build websites, run the servers behind them and keep a few self-hosted AI agents busy. Engineering student in Réunion Island. Most READMEs here are in English.*
+*I build websites, run the servers behind them and keep a few self-hosted AI agents busy. Based in Réunion Island. Most READMEs here are in English.*
 
-**[Portfolio et CV : est1.dev](https://est1.dev)** · [esteban@est1.dev](mailto:esteban@est1.dev)
+**[Portfolio : est1.dev](https://est1.dev)** · [esteban@est1.dev](mailto:esteban@est1.dev)
 
 ### Home Assistant
 
