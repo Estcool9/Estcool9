@@ -22,7 +22,7 @@ Je développe des sites web, j'administre les serveurs qui les font tourner et j
 
 ### Et aussi
 
-- [Nuit de l'Info 2026](https://github.com/Estcool9/nuit-de-l-info-2026) : le musée de l'équipe ESIONE et son défi qualité Toyota
+- [Nuit de l'Info 2026](https://est1.dev/projets/nuit-de-l-info-2026) : un musée en 3D, une enquête sur les données et un défi qualité, en une nuit avec l'équipe ESIONE ([code du défi Toyota](https://github.com/Estcool9/nuit-de-l-info-2026))
 - [Protocole Flipsky FTESC](https://github.com/Estcool9/flipsky-esc-protocol-analysis) : rétro-ingénierie hors ligne d'un contrôleur de trottinette
 - [CoreProtect AutoBuild](https://github.com/Estcool9/CoreProtect-AutoBuild) : les versions de développement du plugin, compilées toutes seules
 - [Bulkwart Register](https://github.com/Estcool9/Bulkwart-register) : des inscriptions validées pour un serveur mail Stalwart
